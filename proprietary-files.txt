@@ -1,4 +1,4 @@
-odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service|9bd177988ec81f7722799abd5666edf945735c1d
+# odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service|9bd177988ec81f7722799abd5666edf945735c1d
 odm/etc/camera/anc/fusion_model|c9393cbc084e9a7992b88cffed18ce0aeed2ccb2
 odm/etc/camera/anc/fusion_model_post|8663703f930195a62b417e385931f857323454f9
 odm/etc/camera/ancbokehseg/anc_cl_kernel.cache|cc415246c573db71fff301b2e993614a676ed668
@@ -771,7 +771,7 @@ odm/etc/camera/wide.bin|778a284bfedcc8a33881b9121b3d5d667d59d19e
 odm/etc/init/init.camera_process.rc|d6edbe74f4f356f721d8599da575ae4e525fb118
 odm/etc/init/init.camera_upate.rc|b24e10b22b108d58041fce8ca5f7c0868814a971
 odm/etc/init/init.odm.camera.provider.override.rc|7ef34a308aff963c0b42c840562cb9d90bba7e87
-odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc|1c49abbacd15f7e40ba549b48f32ba99813abdbf
+# odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc|1c49abbacd15f7e40ba549b48f32ba99813abdbf
 odm/etc/vintf/manifest/manifest_oplus_camera_rfi.xml|c1f0808a02a7d44d54158d2a7f5f1b3623d076ad
 odm/etc/vintf/manifest/manifest_oplus_cameraextension_aidl.xml|26cae610d96fcb2dea171de21172f79e1b1f85f3
 odm/etc/vintf/manifest/manifest_oplus_cammidasservice_aidl.xml|66a7dddeabfde485c90989c8b3fc2fda7e8660a0
@@ -875,12 +875,12 @@ odm/lib64/liboplusblur_capture_api.so|1bef5f962c4e2c56d2ecb0280ef4c77374effa67
 odm/lib64/libsharebuffer.so|3bc7f3e0d3870800d6059a2e6c06a27636817f8d
 odm/lib64/libsharebuffer_impl.so|1ab2533927b04d6a95dede6f9f6d9078bbe84a32
 odm/lib64/libwatermark_photo.so|59cce4212fb674ae621806ba3b1cc39759c5bd70
-odm/lib64/vendor.oplus.hardware.camera_rfi-V1-ndk.so|6a947ef646d5dea3e37cfede26565f0820279a75
-odm/lib64/vendor.oplus.hardware.camera_rfi-V1-service-impl.so|f1a785e71bb6783558ab701bc03e58915c54bbb2
-odm/lib64/vendor.oplus.hardware.cameraextension-V1-service-impl.so|ebf22c1f210725179dd7eeb53f4089be43605a8f
-odm/lib64/vendor.oplus.hardware.cammidasservice-V1-ndk.so|8c23f795b93f2fcfc740111433e409def10f843b
-odm/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so|63f211a894cec7aedf64b95b5d559f1a90a51a0c
-odm/lib64/vendor.oplus.hardware.sendextcamcmd-V2-ndk.so|9c8990c26d352ee818a46b9a125dfd0e9623ee62
+# odm/lib64/vendor.oplus.hardware.camera_rfi-V1-ndk.so|6a947ef646d5dea3e37cfede26565f0820279a75
+# odm/lib64/vendor.oplus.hardware.camera_rfi-V1-service-impl.so|f1a785e71bb6783558ab701bc03e58915c54bbb2
+# odm/lib64/vendor.oplus.hardware.cameraextension-V1-service-impl.so|ebf22c1f210725179dd7eeb53f4089be43605a8f
+# odm/lib64/vendor.oplus.hardware.cammidasservice-V1-ndk.so|8c23f795b93f2fcfc740111433e409def10f843b
+# odm/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so|63f211a894cec7aedf64b95b5d559f1a90a51a0c
+# odm/lib64/vendor.oplus.hardware.sendextcamcmd-V2-ndk.so|9c8990c26d352ee818a46b9a125dfd0e9623ee62
 system/lib64/libziparchive.so:odm/lib64/libziparchive_odm.so;FIX_SONAME|d2c5ad614b1b33df1183d52ed7ce8dd81833d63f|108bcd2652049b266998f2b0c9a97adbbea972ba
 vendor/bin/hw/vendor.qti.camera.provider-service_64|d888dd1ab4a71234d53fc680dd9b90c2109a7fa6|99480809afe7a4b4ffedad581a8a1d1c4ca72a1d
 vendor/lib64/camera/components/com.arcsoft.node.eisv2.so|3321b57f4d93d3d306b834feaedbb352c9806978
@@ -1014,7 +1014,7 @@ vendor/lib64/libmmcamera_mfnr.so|ad7f169d92d71f761dffd17ea924c357e3e8b24f
 vendor/lib64/libmmcamera_mfnr_t4.so|fd1834424ddae517d75f34197e7d06396f891e9c
 vendor/lib64/libmmcamera_pdpc.so|f297f6ac2669fb9ee7de9ece25266686ab426361
 vendor/lib64/libqshcamera.so|09234722d563f96fd8ce2dc29966034277f3695f
-vendor/lib64/vendor.oplus.hardware.cameraextension-V1-ndk.so|9d991dd161bce64ae5487a5a4b6298b7928c2291
-vendor/lib64/vendor.oplus.hardware.cammidasservice-V1-ndk.so;MODULE_SUFFIX=_vendor|8c23f795b93f2fcfc740111433e409def10f843b
+# vendor/lib64/vendor.oplus.hardware.cameraextension-V1-ndk.so|9d991dd161bce64ae5487a5a4b6298b7928c2291
+# vendor/lib64/vendor.oplus.hardware.cammidasservice-V1-ndk.so;MODULE_SUFFIX=_vendor|8c23f795b93f2fcfc740111433e409def10f843b
 vendor/lib64/vendor.qti.hardware.camera.aon-service-impl.so|534218a04cf3efdc6dcc93789177ce7211ca6d88
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|ac038e09cf91769f52d72e150b9f82125f6d0a77
