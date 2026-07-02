@@ -1,0 +1,20 @@
+# Camera libs for sphal namespace access
+libarcsoft_hdr_couple_api.so
+libarcsoft_high_dynamic_range_couple.so
+libarcsoft_smart_denoise.so
+libarcsoft_turbo_hdr_raw.so
+libarcsoft_turbo_raw.so
+libarcsoft_qnnhtp.so
+libQnnHtp.so
+libQnnSystem.so
+libQnnHtpV73Stub.so
+libQnnGpu.so
+libAlgoProcess.so
+libAlgoInterface.so
+libOplusSecurity.so
+libalog.so
+libapsfixup.so
+libOplusPDCore.so
+libOCCE3A.so
+libhwconfigurationutil.so
+libextensionlayer.so

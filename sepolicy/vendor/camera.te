@@ -1,0 +1,56 @@
+# OOSCamera Port v10.2 - SELinux enforcing rules
+# Magisk allow rules may not patch on this kernel
+# Using permissive domains as fallback
+
+# Make camera-critical domains permissive
+# This allows camera to work while keeping rest of system enforcing
+permissive priv_app;
+permissive hal_camera_default;
+permissive cameraserver;
+
+# Also keep the allow rules as backup (if Magisk patching works)
+allow priv_app vendor_file:dir { search read getattr open };
+allow priv_app vendor_file:file { read open getattr map execute };
+allow priv_app tmpfs:file { read open getattr map execute };
+allow priv_app vendor_data_file:dir { search read write add_name };
+allow priv_app vendor_data_file:file { create read write open append getattr };
+allow priv_app camera_data_file:dir rw_dir_perms;
+allow priv_app camera_data_file:file create_file_perms;
+allow priv_app vendor_xdsp_device:chr_file { read open ioctl };
+allow priv_app vendor_qdsp_device:chr_file { read open ioctl };
+allow priv_app hal_camera:fd use;
+allow priv_app hal_camera_service:service_manager find;
+allow priv_app hal_graphics_composer:fd use;
+allow priv_app hal_graphics_composer_service:service_manager find;
+allow priv_app surfaceflinger:fd use;
+allow priv_app system_server:binder { call transfer };
+allow priv_app camera_service:service_manager find;
+allow priv_app vendor_default_prop:file { read open getattr map };
+allow priv_app priv_app_data_file:dir read;
+allow priv_app priv_app_data_file:file read;
+
+allow hal_camera_default vendor_file:dir { search read write add_name create remove_name rmdir getattr open };
+allow hal_camera_default vendor_file:file { create read write open append getattr lock map execute execute_no_trans unlink rename };
+allow hal_camera_default vendor_configs_file:dir { search read };
+allow hal_camera_default vendor_configs_file:file { read open getattr map };
+allow hal_camera_default unlabeled:dir { search read write add_name create remove_name rmdir getattr open };
+allow hal_camera_default unlabeled:file { create read write open append getattr lock map unlink rename };
+allow hal_camera_default opluscamera_app_data_file:dir { search read write add_name };
+allow hal_camera_default opluscamera_app_data_file:file { create read write open };
+allow hal_camera_default system_prop:file { read open getattr map };
+allow hal_camera_default vendor_default_prop:file { read open getattr map };
+allow hal_camera_default default_prop:file { read open getattr map };
+allow hal_camera_default vendor_data_file:dir { search write add_name create };
+allow hal_camera_default vendor_data_file:file { create read write open append getattr lock };
+allow hal_camera_default camera_data_file:dir { search write add_name create };
+allow hal_camera_default camera_data_file:file { create read write open append getattr lock };
+allow hal_camera_default same_process_hal_file:dir search;
+allow hal_camera_default same_process_hal_file:file { read open getattr map };
+allow hal_camera_default odm_file:dir search;
+allow hal_camera_default odm_file:file { read open execute execute_no_trans };
+allow hal_camera_default system_file:file { read open getattr map };
+
+allow cameraserver system_file:file { read open getattr map execute };
+allow cameraserver vendor_file:file { read open getattr map };
+allow cameraserver tmpfs:file { read open getattr map };
+allow cameraserver system_ext_file:file { read open getattr map };
